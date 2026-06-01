@@ -1,0 +1,46 @@
+{
+  "name": "ag-github-security-scanner",
+  "version": "0.1.0",
+  "description": "Local-first authorized security scanning dashboard with real-time telemetry and heuristic analysis.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "check": "node scripts/smoke-check.js"
+  },
+  "keywords": [
+    "security",
+    "pentest",
+    "red-team",
+    "dashboard",
+    "vulnerability-scanner",
+    "authorized-testing"
+  ],
+  "author": "Himanshu Agrawal",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Himanshuagrawal4/ag-github-security-scanner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Himanshuagrawal4/ag-github-security-scanner/issues"
+  },
+  "homepage": "https://github.com/Himanshuagrawal4/ag-github-security-scanner#readme",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "node-schedule": "^2.1.1",
+    "uuid": "^11.1.1",
+    "ws": "^8.17.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.1.4"
+  }
+}
